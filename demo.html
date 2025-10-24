@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aalia Radio - Démonstration</title>
+    <meta name="description" content="Aalia Radio - Votre radio marocaine pour la culture, le sport, la musique et le lifestyle. Écoutez en direct et découvrez nos émissions.">
+    
+    <!-- CSS -->
+    <link href="public/css/app.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <i class="fas fa-radio"></i>
+                    <span>Aalia Radio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    Accueil
+                </a>
+                <a href="#emissions" class="nav-link">
+                    <i class="fas fa-microphone"></i>
+                    Émissions
+                </a>
+                <a href="#videos" class="nav-link">
+                    <i class="fas fa-play"></i>
+                    Vidéos
+                </a>
+                <a href="#about" class="nav-link">
+                    <i class="fas fa-info-circle"></i>
+                    À propos
+                </a>
+                <a href="#contact" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    Contact
+                </a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Bienvenue sur Aalia Radio</h1>
+                <p>Votre radio marocaine pour la culture, le sport, la musique et le lifestyle. Découvrez nos émissions et écoutez en direct.</p>
+                
+                <!-- Radio Player -->
+                <div class="radio-player">
+                    <div class="player-controls">
+                        <button class="play-btn" id="playBtn" onclick="toggleRadio()">
+                            <i class="fas fa-play" id="playIcon"></i>
+                        </button>
+                    </div>
+                    <div class="player-info">
+                        <div class="player-title">Aalia Radio - En Direct</div>
+                        <div class="player-status" id="playerStatus">Prêt à écouter</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Nos Catégories</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="category-title">Culture</h3>
+                        <p class="category-description">Découvrez la richesse culturelle marocaine à travers nos émissions dédiées à l'art, la littérature et les traditions.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h3 class="category-title">Sport</h3>
+                        <p class="category-description">Suivez l'actualité sportive marocaine et internationale, avec un focus spécial sur la CAN 2025.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3 class="category-title">Musique</h3>
+                        <p class="category-description">Plongez dans l'univers musical marocain et international avec nos playlists et découvertes.</p>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="category-title">Lifestyle</h3>
+                        <p class="category-description">Mode, beauté, cuisine, bien-être... Tout ce qui fait le style de vie marocain moderne.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Emissions -->
+        <section id="emissions" class="featured-emissions" style="padding: 4rem 0; background: var(--text-light);">
+            <div class="container">
+                <h2 class="section-title">Émissions en Direct</h2>
+                <div class="categories-grid">
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Culture Marocaine</h3>
+                            <p class="card-description">Une émission dédiée à la richesse culturelle du Maroc, de ses traditions ancestrales à ses expressions contemporaines.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-clock"></i> Lundi - Vendredi 10:00 - 12:00</span>
+                                <span><i class="fas fa-tag"></i> Culture</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Sport & CAN 2025</h3>
+                            <p class="card-description">Toute l'actualité sportive marocaine avec un focus spécial sur la Coupe d'Afrique des Nations 2025.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-clock"></i> Lundi - Dimanche 18:00 - 20:00</span>
+                                <span><i class="fas fa-tag"></i> Sport</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--accent-color), var(--primary-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Musique du Monde</h3>
+                            <p class="card-description">Découvrez les plus belles mélodies marocaines et internationales dans cette émission musicale.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-clock"></i> Samedi - Dimanche 14:00 - 16:00</span>
+                                <span><i class="fas fa-tag"></i> Musique</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Lifestyle Moderne</h3>
+                            <p class="card-description">Mode, beauté, cuisine et bien-être : tout ce qui fait le style de vie marocain contemporain.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-clock"></i> Mardi - Jeudi 16:00 - 18:00</span>
+                                <span><i class="fas fa-tag"></i> Lifestyle</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Videos Section -->
+        <section id="videos" class="featured-videos" style="padding: 4rem 0; background: var(--bg-light);">
+            <div class="container">
+                <h2 class="section-title">Moments Forts</h2>
+                <div class="categories-grid">
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Interview avec l'équipe nationale</h3>
+                            <p class="card-description">Exclusif : rencontre avec les joueurs de l'équipe nationale marocaine avant la CAN 2025.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-play"></i> Replay</span>
+                                <span><i class="fas fa-clock"></i> 25:30</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-headphones"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Podcast : Histoire du Maroc</h3>
+                            <p class="card-description">Une série de podcasts retraçant l'histoire riche et fascinante du Royaume du Maroc.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-headphones"></i> Podcast</span>
+                                <span><i class="fas fa-clock"></i> 45:15</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-image" style="background: linear-gradient(135deg, var(--accent-color), var(--primary-color)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Moment Fort : CAN 2025</h3>
+                            <p class="card-description">Revivez les moments les plus marquants de la cérémonie d'ouverture de la CAN 2025.</p>
+                            <div class="card-meta">
+                                <span><i class="fas fa-star"></i> Moment Fort</span>
+                                <span><i class="fas fa-clock"></i> 15:45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="mission" style="padding: 4rem 0; background: var(--text-light);">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                    <div>
+                        <h2 style="font-size: 2.5rem; font-weight: 700; color: var(--secondary-color); margin-bottom: 2rem;">Notre Mission</h2>
+                        <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-gray); margin-bottom: 1.5rem;">
+                            Aalia Radio est née de la passion pour la culture marocaine et de la volonté de créer un espace de diffusion unique, 
+                            alliant tradition et modernité. Notre mission est de valoriser la richesse culturelle du Maroc tout en 
+                            accompagnant notre auditoire dans les moments forts de la vie nationale.
+                        </p>
+                        <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-gray); margin-bottom: 2rem;">
+                            Que ce soit à travers nos émissions culturelles, nos retransmissions sportives, notamment la CAN 2025, 
+                            ou nos programmes lifestyle, nous nous efforçons de créer du contenu de qualité qui résonne avec 
+                            l'identité marocaine contemporaine.
+                        </p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); border-radius: 1rem; padding: 3rem; color: white;">
+                            <i class="fas fa-radio" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Aalia Radio</h3>
+                            <p style="opacity: 0.9;">Votre radio marocaine de référence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact" style="padding: 4rem 0; background: var(--bg-light);">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+                    <!-- Formulaire de Contact -->
+                    <div>
+                        <h2 style="font-size: 2rem; font-weight: 700; color: var(--secondary-color); margin-bottom: 2rem;">Envoyez-nous un Message</h2>
+                        
+                        <form style="background: var(--text-light); padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow);">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nom complet *</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Adresse email *</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i>
+                                Envoyer le Message
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Informations de Contact -->
+                    <div>
+                        <h2 style="font-size: 2rem; font-weight: 700; color: var(--secondary-color); margin-bottom: 2rem;">Nos Coordonnées</h2>
+                        
+                        <div style="background: var(--text-light); padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 style="color: var(--secondary-color); margin-bottom: 0.25rem;">Email</h4>
+                                    <p style="color: var(--text-gray);">contact@aalia-radio.com</p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 style="color: var(--secondary-color); margin-bottom: 0.25rem;">Téléphone</h4>
+                                    <p style="color: var(--text-gray);">+212 5XX XXX XXX</p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: var(--secondary-color); display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 style="color: var(--secondary-color); margin-bottom: 0.25rem;">Adresse</h4>
+                                    <p style="color: var(--text-gray);">Casablanca, Maroc</p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 style="color: var(--secondary-color); margin-bottom: 0.25rem;">Horaires</h4>
+                                    <p style="color: var(--text-gray);">24h/24 - 7j/7</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Réseaux Sociaux -->
+                        <div style="background: var(--text-light); padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow);">
+                            <h3 style="color: var(--secondary-color); margin-bottom: 1.5rem; text-align: center;">Suivez-nous</h3>
+                            <div class="social-links" style="justify-content: center;">
+                                <a href="#" class="social-link" style="width: 50px; height: 50px;">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link" style="width: 50px; height: 50px;">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-link" style="width: 50px; height: 50px;">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link" style="width: 50px; height: 50px;">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta" style="padding: 4rem 0; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: var(--text-light); text-align: center;">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Rejoignez la Communauté Aalia</h2>
+                <p style="font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.9;">Restez connecté avec nous sur les réseaux sociaux</p>
+                <div class="social-links" style="justify-content: center;">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aalia Radio</h3>
+                    <p>Votre radio marocaine pour la culture, le sport, la musique et le lifestyle.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#emissions">Émissions</a></li>
+                        <li><a href="#videos">Vidéos</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@aalia-radio.com</p>
+                    <p><i class="fas fa-phone"></i> +212 5XX XXX XXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Casablanca, Maroc</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aalia Radio. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="public/js/app.js"></script>
+</body>
+</html>
